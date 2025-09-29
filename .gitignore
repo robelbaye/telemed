@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+# Environment files
+.env*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# Build outputs
+dist/
+build/
+
+# SQLite database files
+*.db
+*.sqlite
+
+# Coverage reports
+coverage/
+
+# Temporary folders
+tmp/
+temp/
